@@ -1,1 +1,4 @@
-Fast internal validator: feasible
+Solution is feasible
+Tardiness: 115143
+Makespan: 41437
+Total solution cost: 156580
