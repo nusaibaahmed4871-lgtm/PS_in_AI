@@ -1,3 +1,4 @@
+% Converted from PSSAI_PMS_j100_m7_r10_3.json
 n_jobs = 100;
 n_machines = 7;
 n_resources = 10;

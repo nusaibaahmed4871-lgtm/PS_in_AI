@@ -1,0 +1,4 @@
+Solution is feasible
+Tardiness: 21694805
+Makespan: 262305
+Total solution cost: 21957110

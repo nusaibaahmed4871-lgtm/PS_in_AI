@@ -10,13 +10,12 @@ PSSAI_PMS_j10_m3_r1_5.json,time_indexed,3680,404,3276,True,PSSAI_PMS_j10_m3_r1_5
 PSSAI_PMS_j10_m3_r2_3.json,time_indexed,4009,1710,2299,True,PSSAI_PMS_j10_m3_r2_3.solution.json
 PSSAI_PMS_j10_m4_r1_4.json,time_indexed,14662,9454,5208,True,PSSAI_PMS_j10_m4_r1_4.solution.json
 PSSAI_PMS_j500_m3_r33_2.json,time_indexed,6621607,6490359,131248,True,PSSAI_PMS_j500_m3_r33_2.solution.json
-PSSAI_PMS_j500_m5_r31_5.json,,,,,False,
+PSSAI_PMS_j500_m5_r31_5.json,closure_first,149683802,148736227,947575,True,
 PSSAI_PMS_j500_m7_r14_3.json,time_indexed,3196017,3127384,68633,True,PSSAI_PMS_j500_m7_r14_3.solution.json
-PSSAI_PMS_j500_m7_r25_4.json,,,,,False,
+PSSAI_PMS_j500_m7_r25_4.json,closure_first,21957110,21694805,262305,True,
 PSSAI_PMS_j500_m8_r29_1.json,time_indexed,4649326,3815549,833777,True,PSSAI_PMS_j500_m8_r29_1.solution.json
 PSSAI_PMS_j50_m1_r5_3.json,time_indexed,50989,719,50270,True,PSSAI_PMS_j50_m1_r5_3.solution.json
 PSSAI_PMS_j50_m2_r8_1.json,time_indexed,30883,5160,25723,True,PSSAI_PMS_j50_m2_r8_1.solution.json
 PSSAI_PMS_j50_m5_r5_5.json,time_indexed,45289,31183,14106,True,PSSAI_PMS_j50_m5_r5_5.solution.json
 PSSAI_PMS_j50_m5_r8_2.json,time_indexed,32312,17737,14575,True,PSSAI_PMS_j50_m5_r8_2.solution.json
 PSSAI_PMS_j50_m5_r8_4.json,sequence_improved,156580,115143,41437,True,PSSAI_PMS_j50_m5_r8_4.solution.json
-ToyInstance.json,time_indexed,14,5,9,True,ToyInstance.solution.json

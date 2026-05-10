@@ -84,7 +84,6 @@ constraint forall(j in JOBS, m in MACHINES)(
 );
 
 % Cumulative resource constraints.
-% Blocking tasks represent unavailable capacity intervals.
 constraint forall(r in RESOURCES)(
     cumulative(
         [start[j] | j in JOBS] ++ [block_start[r, b] | b in BLOCKS],
